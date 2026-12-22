@@ -86,7 +86,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       # Pinned exactly: "stable" moves under the pipeline and could break a release.
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           channel: stable
           flutter-version: "3.47.0"
@@ -247,7 +247,7 @@ jobs:
                       ASC_API_KEY_BASE64 ASC_KEY_ID ASC_ISSUER_ID NEWME_APP_KEY; do
             test -n "${!name}" || { echo "::error::Secret $name is not set"; exit 1; }
           done
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
           channel: stable
           flutter-version: "3.47.0"
